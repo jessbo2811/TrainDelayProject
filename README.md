@@ -1,4 +1,4 @@
-# train_delay_project
+# Train Delay Project
 An analysis of the delays of different train operators in the United Kingdom, and advice about the actions to take to improve them
 
 My first step was to find the train delay data from the ORR data portal, and then I normalised this data into two tables, one for the train operators, and one for all delay records.
